@@ -1,0 +1,47 @@
+# Sensitive files
+github_accounts.csv
+project_description.txt
+
+# Dependencies
+node_modules/
+lib/
+
+# Build outputs
+out/
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+coverage.json
+lcov.info
+
+# Broadcast logs
+broadcast/
+
+# Foundry
+cache_forge/
+out_forge/
+
