@@ -1,0 +1,35 @@
+{
+  "name": "@novaintent/protocol",
+  "version": "1.0.0",
+  "description": "Universal Intent Router & Solver Marketplace",
+  "author": "NovaIntent Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nhffgjrsfgh/NovaIntent.git"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "intent",
+    "solver",
+    "defi",
+    "auction",
+    "eip712"
+  ],
+  "scripts": {
+    "test": "forge test",
+    "test:verbose": "forge test -vvv",
+    "test:gas": "forge test --gas-report",
+    "build": "forge build",
+    "clean": "forge clean",
+    "deploy:arbitrum": "forge script script/Deploy.s.sol --rpc-url $ARBITRUM_RPC_URL --broadcast --verify",
+    "deploy:base": "forge script script/Deploy.s.sol --rpc-url $BASE_RPC_URL --broadcast --verify",
+    "lint": "solhint 'src/**/*.sol' 'test/**/*.sol'",
+    "format": "forge fmt"
+  },
+  "devDependencies": {
+    "solhint": "^3.6.2"
+  }
+}
+
