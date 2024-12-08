@@ -49,28 +49,64 @@ NovaIntent is a decentralized intent-routing and solver marketplace that allows 
 
 ### Prerequisites
 
-- Foundry
+- [Foundry](https://book.getfoundry.sh/getting-started/installation)
 - Node.js >= 16.x
 - Solidity ^0.8.20
+- Git
 
 ### Installation
 
 ```bash
+# Clone the repository
 git clone https://github.com/nhffgjrsfgh/NovaIntent.git
 cd NovaIntent
+
+# Install Foundry dependencies
 forge install
+
+# Install Node dependencies (optional)
+npm install
 ```
 
 ### Build
 
 ```bash
+# Using Foundry
 forge build
+
+# Using Makefile
+make build
 ```
 
 ### Test
 
 ```bash
+# Run all tests
 forge test
+
+# Run tests with verbosity
+forge test -vvv
+
+# Run tests with gas reporting
+forge test --gas-report
+
+# Using Makefile
+make test
+make test-v
+make test-gas
+```
+
+### Deploy
+
+```bash
+# Set environment variables in .env file
+cp .env.example .env
+
+# Deploy to Arbitrum
+make deploy-arbitrum
+
+# Deploy to Base
+make deploy-base
 ```
 
 ## License
