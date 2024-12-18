@@ -1,0 +1,52 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- Initial protocol implementation
+- Core smart contracts (IntentGateway, AuctionManager, ExecutionRouter)
+- Reputation and staking systems
+- Settlement module for fee distribution
+- EIP-712 signature verification
+- Commit-reveal auction mechanism
+- Comprehensive test suite
+- Deployment scripts for Arbitrum and Base
+- API documentation
+- Architecture documentation
+- Security policy
+- Contributing guidelines
+- CI/CD workflows
+
+### Changed
+- N/A
+
+### Deprecated
+- N/A
+
+### Removed
+- N/A
+
+### Fixed
+- N/A
+
+### Security
+- Added reentrancy protection
+- Implemented replay attack prevention
+- Added front-running protection via commit-reveal
+
+## [1.0.0] - 2024-12-18
+
+### Added
+- Complete NovaIntent protocol v1.0
+- Full smart contract suite
+- Testing infrastructure
+- Documentation suite
+
+[Unreleased]: https://github.com/nhffgjrsfgh/NovaIntent/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/nhffgjrsfgh/NovaIntent/releases/tag/v1.0.0
+
