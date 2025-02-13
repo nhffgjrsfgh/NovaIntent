@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sol linguist-language=Solidity
+*.md linguist-detectable
+*.js linguist-detectable
+*.ts linguist-detectable
+
