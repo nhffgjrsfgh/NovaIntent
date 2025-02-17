@@ -109,7 +109,18 @@ make deploy-arbitrum
 make deploy-base
 ```
 
+## Community
+
+- [GitHub](https://github.com/nhffgjrsfgh/NovaIntent)
+- [Documentation](./docs)
+- [API Reference](./API.md)
+- [Contributing Guide](./CONTRIBUTING.md)
+
 ## License
 
 MIT License - see [LICENSE](LICENSE) file for details
+
+## Acknowledgments
+
+Built with ❤️ by the NovaIntent team and contributors.
 
