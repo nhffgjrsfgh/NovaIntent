@@ -21,12 +21,15 @@
     "test": "forge test",
     "test:verbose": "forge test -vvv",
     "test:gas": "forge test --gas-report",
+    "test:coverage": "forge coverage",
     "build": "forge build",
     "clean": "forge clean",
     "deploy:arbitrum": "forge script script/Deploy.s.sol --rpc-url $ARBITRUM_RPC_URL --broadcast --verify",
     "deploy:base": "forge script script/Deploy.s.sol --rpc-url $BASE_RPC_URL --broadcast --verify",
+    "interact": "forge script script/Interact.s.sol",
     "lint": "solhint 'src/**/*.sol' 'test/**/*.sol'",
-    "format": "forge fmt"
+    "format": "forge fmt",
+    "verify": "forge script script/Verify.s.sol"
   },
   "devDependencies": {
     "solhint": "^3.6.2"
