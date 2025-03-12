@@ -53,6 +53,7 @@ contract IntentGateway is IIntent {
 
     /**
      * @notice Constructor
+     * @dev Initializes the contract with admin and domain separator
      */
     constructor() {
         admin = msg.sender;
