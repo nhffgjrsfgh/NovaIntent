@@ -46,6 +46,7 @@ contract AuctionManager is ISolver {
     /**
      * @notice Constructor
      * @param _intentGateway Address of IntentGateway contract
+     * @dev Sets the intent gateway reference and initializes admin
      */
     constructor(address _intentGateway) {
         require(_intentGateway != address(0), "Invalid gateway address");
