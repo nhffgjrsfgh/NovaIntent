@@ -56,6 +56,7 @@ contract ExecutionRouter {
      * @notice Constructor
      * @param _intentGateway Address of IntentGateway contract
      * @param _auctionManager Address of AuctionManager contract
+     * @dev Initializes contract references and reentrancy guard
      */
     constructor(address _intentGateway, address _auctionManager) {
         require(_intentGateway != address(0), "Invalid gateway");
