@@ -46,6 +46,7 @@ contract ReputationRegistry is ISolver {
 
     /**
      * @notice Constructor
+     * @dev Initializes the contract with admin
      */
     constructor() {
         admin = msg.sender;
