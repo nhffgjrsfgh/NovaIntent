@@ -62,6 +62,7 @@ contract SolverStaking {
     /**
      * @notice Constructor
      * @param _treasury Treasury address for slashed funds
+     * @dev Initializes admin and treasury address
      */
     constructor(address _treasury) {
         require(_treasury != address(0), "Invalid treasury");
