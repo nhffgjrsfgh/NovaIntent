@@ -33,6 +33,7 @@ library Math {
      * @param currentCount Current number of items
      * @param newValue New value to include
      * @return New weighted average
+     * @dev Returns newValue if currentCount is 0
      */
     function weightedAverage(
         uint256 currentAverage,
