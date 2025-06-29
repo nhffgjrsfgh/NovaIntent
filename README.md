@@ -2,6 +2,10 @@
 
 Universal Intent Router & Solver Marketplace
 
+[![Test](https://github.com/nhffgjrsfgh/NovaIntent/workflows/Test/badge.svg)](https://github.com/nhffgjrsfgh/NovaIntent/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Solidity](https://img.shields.io/badge/Solidity-0.8.20-blue)](https://soliditylang.org/)
+
 ## Overview
 
 NovaIntent is a decentralized intent-routing and solver marketplace that allows users to express "what they want" (Intents) instead of "how to execute" (Transactions). Solvers compete to fulfill user intents through the most optimal execution path, measured by cost, slippage, privacy, and success rate.
