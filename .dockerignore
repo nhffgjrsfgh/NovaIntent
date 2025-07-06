@@ -1,0 +1,14 @@
+node_modules
+out
+cache
+artifacts
+.env
+.env.local
+*.log
+.DS_Store
+coverage
+broadcast
+.github
+docs
+test
+
