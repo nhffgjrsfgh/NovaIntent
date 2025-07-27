@@ -45,3 +45,11 @@ broadcast/
 cache_forge/
 out_forge/
 
+# Test artifacts
+*.t.sol.tmp
+test-results/
+
+# Deployment logs
+deployments/
+
+
