@@ -1,6 +1,10 @@
 {
   "name": "@novaintent/protocol",
   "version": "1.0.0",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
   "description": "Universal Intent Router & Solver Marketplace",
   "author": "NovaIntent Contributors",
   "license": "MIT",
