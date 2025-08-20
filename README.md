@@ -124,7 +124,15 @@ make deploy-base
 
 MIT License - see [LICENSE](LICENSE) file for details
 
+## Status
+
+🚀 **Current Status**: Ready for testnet deployment
+📝 **Version**: 1.0.0
+🔒 **Security**: Audit pending
+
 ## Acknowledgments
 
 Built with ❤️ by the NovaIntent team and contributors.
+
+See [ACKNOWLEDGMENTS.md](./ACKNOWLEDGMENTS.md) for detailed credits.
 
