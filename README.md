@@ -113,12 +113,24 @@ make deploy-arbitrum
 make deploy-base
 ```
 
+## Documentation
+
+- [Architecture](./ARCHITECTURE.md) - System design and architecture
+- [API Reference](./API.md) - Complete API documentation
+- [Deployment Guide](./docs/DEPLOYMENT.md) - Deployment instructions
+- [Solver Guide](./docs/SOLVER_GUIDE.md) - Guide for solver operators
+- [Integration Guide](./docs/INTEGRATION.md) - DApp integration guide
+- [Testing Guide](./docs/TESTING.md) - Testing documentation
+- [Gas Optimization](./docs/GAS_OPTIMIZATION.md) - Gas optimization strategies
+- [FAQ](./docs/FAQ.md) - Frequently asked questions
+- [Glossary](./docs/GLOSSARY.md) - Terms and definitions
+
 ## Community
 
 - [GitHub](https://github.com/nhffgjrsfgh/NovaIntent)
-- [Documentation](./docs)
-- [API Reference](./API.md)
 - [Contributing Guide](./CONTRIBUTING.md)
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
+- [Security Policy](./SECURITY.md)
 
 ## License
 
