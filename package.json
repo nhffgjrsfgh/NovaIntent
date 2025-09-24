@@ -37,6 +37,10 @@
   },
   "devDependencies": {
     "solhint": "^3.6.2"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nhffgjrsfgh"
   }
 }
 
