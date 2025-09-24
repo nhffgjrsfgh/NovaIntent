@@ -51,6 +51,8 @@ NovaIntent is a decentralized intent-routing and solver marketplace that allows 
 
 ## Getting Started
 
+For a quick setup, see [QUICKSTART.md](./docs/QUICKSTART.md).
+
 ### Prerequisites
 
 - [Foundry](https://book.getfoundry.sh/getting-started/installation)
