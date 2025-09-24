@@ -1,0 +1,20 @@
+# Code Owners for NovaIntent
+
+# Default owners for everything
+* @nhffgjrsfgh
+
+# Smart contracts
+/src/ @nhffgjrsfgh @JonasZimmerman @AdolphHoratio
+
+# Tests
+/test/ @QuinnBroad @DoraDorothea @MonaDalton
+
+# Documentation
+/docs/ @nhffgjrsfgh @QuinnBroad
+*.md @nhffgjrsfgh @QuinnBroad
+
+# Configuration
+foundry.toml @JonasZimmerman
+package.json @MonaDalton
+.github/ @AdolphHoratio
+
