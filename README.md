@@ -140,9 +140,10 @@ MIT License - see [LICENSE](LICENSE) file for details
 
 ## Status
 
-🚀 **Current Status**: Ready for testnet deployment
-📝 **Version**: 1.0.0
-🔒 **Security**: Audit pending
+🚀 **Current Status**: Ready for testnet deployment  
+📝 **Version**: 1.0.0  
+🔒 **Security**: Audit pending  
+📅 **Release Date**: September 24, 2025
 
 ## Acknowledgments
 
