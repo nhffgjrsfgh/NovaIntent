@@ -36,7 +36,7 @@
     "verify": "forge script script/Verify.s.sol"
   },
   "devDependencies": {
-    "solhint": "^3.6.2"
+    "solhint": "^6.0.1"
   },
   "funding": {
     "type": "github",
